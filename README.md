@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0367-valid-perfect-square](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0367-valid-perfect-square) |
 ## String
 |  |
 | ------- |
@@ -60,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0290-word-pattern](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0290-word-pattern) |
+## Math
+|  |
+| ------- |
+| [0367-valid-perfect-square](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0367-valid-perfect-square) |
 <!---LeetCode Topics End-->
