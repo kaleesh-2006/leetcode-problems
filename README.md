@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0232-implement-queue-using-stacks](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0232-implement-queue-using-stacks) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Tree
 |  |
@@ -73,4 +74,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
