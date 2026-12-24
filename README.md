@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0367-valid-perfect-square) |
 ## Counting
 |  |
@@ -92,4 +93,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0513-find-bottom-left-tree-value](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0513-find-bottom-left-tree-value) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
