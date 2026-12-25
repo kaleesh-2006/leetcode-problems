@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0513-find-bottom-left-tree-value](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0513-find-bottom-left-tree-value) |
+| [0672-bulb-switcher-ii](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 | [0993-cousins-in-binary-tree](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0993-cousins-in-binary-tree) |
 ## Binary Tree
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0367-valid-perfect-square) |
+| [0672-bulb-switcher-ii](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Counting
 |  |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0513-find-bottom-left-tree-value](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0513-find-bottom-left-tree-value) |
+| [0672-bulb-switcher-ii](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 | [0993-cousins-in-binary-tree](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0993-cousins-in-binary-tree) |
 ## Brainteaser
 |  |
@@ -106,4 +109,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3345-smallest-divisible-digit-product-i) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
