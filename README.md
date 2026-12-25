@@ -113,4 +113,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
