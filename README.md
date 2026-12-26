@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0179-largest-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0179-largest-number](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0179-largest-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0383-ransom-note) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -117,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0584-find-customer-referee](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0584-find-customer-referee) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
