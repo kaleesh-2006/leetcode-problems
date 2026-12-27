@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0383-ransom-note) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0367-valid-perfect-square) |
 | [0672-bulb-switcher-ii](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3894-traffic-signal-color](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0498-diagonal-traverse](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0498-diagonal-traverse) |
 | [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
