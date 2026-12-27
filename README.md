@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0179-largest-number) |
 | [0498-diagonal-traverse](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0498-diagonal-traverse) |
+| [0560-subarray-sum-equals-k](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0290-word-pattern](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0383-ransom-note) |
+| [0560-subarray-sum-equals-k](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
@@ -133,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0498-diagonal-traverse) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
