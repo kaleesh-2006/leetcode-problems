@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0498-diagonal-traverse) |
 | [0560-subarray-sum-equals-k](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0383-ransom-note) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0383-ransom-note) |
 | [0560-subarray-sum-equals-k](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Design
 |  |
