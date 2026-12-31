@@ -145,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
