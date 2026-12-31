@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0179-largest-number) |
 | [0498-diagonal-traverse](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0498-diagonal-traverse) |
 | [0560-subarray-sum-equals-k](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
+| [1090-largest-values-from-labels](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1090-largest-values-from-labels) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
@@ -37,11 +38,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0179-largest-number) |
+| [1090-largest-values-from-labels](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1090-largest-values-from-labels) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0179-largest-number) |
+| [1090-largest-values-from-labels](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1090-largest-values-from-labels) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
@@ -83,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0383-ransom-note) |
 | [0560-subarray-sum-equals-k](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
+| [1090-largest-values-from-labels](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1090-largest-values-from-labels) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
@@ -98,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0383-ransom-note) |
+| [1090-largest-values-from-labels](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1090-largest-values-from-labels) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Design
