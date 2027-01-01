@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0179-largest-number) |
+| [0495-teemo-attacking](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0495-teemo-attacking) |
 | [0498-diagonal-traverse](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0498-diagonal-traverse) |
 | [0560-subarray-sum-equals-k](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
 | [1090-largest-values-from-labels](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1090-largest-values-from-labels) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0495-teemo-attacking](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0495-teemo-attacking) |
 | [0498-diagonal-traverse](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0498-diagonal-traverse) |
 | [3842-toggle-light-bulbs](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3894-traffic-signal-color) |
