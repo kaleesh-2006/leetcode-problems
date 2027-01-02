@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0498-diagonal-traverse) |
 | [0560-subarray-sum-equals-k](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
 | [1090-largest-values-from-labels](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1090-largest-values-from-labels) |
+| [1953-maximum-number-of-weeks-for-which-you-can-work](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1953-maximum-number-of-weeks-for-which-you-can-work) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaleesh-2006/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0179-largest-number](https://github.com/kaleesh-2006/leetcode-problems/tree/master/0179-largest-number) |
 | [1090-largest-values-from-labels](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1090-largest-values-from-labels) |
+| [1953-maximum-number-of-weeks-for-which-you-can-work](https://github.com/kaleesh-2006/leetcode-problems/tree/master/1953-maximum-number-of-weeks-for-which-you-can-work) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kaleesh-2006/leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
